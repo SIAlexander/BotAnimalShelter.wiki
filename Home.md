@@ -1,4 +1,4 @@
-## # Welcome to the BotAnimalShelter wiki!
+# Welcome to the BotAnimalShelter wiki!
 
 Let write Wiki for Our project!
 
